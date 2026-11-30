@@ -9,6 +9,15 @@
     background-image: url('../images/azim-khan-ronnie-UUgqdCRktNQ-unsplash.jpg');
     background-position: center top;
 }
+
+.title-section-header {
+      margin-bottom: -5px;
+}
+
+.title-section-subtitle{
+  margin-bottom: 40px;
+}
+
 .title-section-button{
       color: var(--titlesectionPrimaryColor);
 border: solid var(--titlesectionPrimaryColor) 1px;
